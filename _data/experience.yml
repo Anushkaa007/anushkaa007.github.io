@@ -1,34 +1,34 @@
-- role: "Research Intern"
+- role: "Research Assistant"
   when: "Feb 2026 &ndash; Present"
-  org: "Genzel Lab, Donders Institute for Brain, Cognition and Behaviour, Nijmegen, Netherlands, Co-PIs: Dr. Lisa Genzel &amp; Dr. Lionel Dahan (CRCA, Toulouse)"
+  org: "Donders Institute for Brain, Cognition and Behaviour, Nijmegen, Netherlands, Co-PIs: Dr. Lisa Genzel &amp; Dr. Lionel Dahan (CRCA, Toulouse)"
   image: "/assets/img/oscillations.svg"
   bullets:
-    - "Investigating how intrinsic network hyperexcitability disrupts sleep-dependent hippocampal&ndash;cortical coordination in an Alzheimer&rsquo;s disease mouse model, probing circuit mechanisms of memory destabilisation."
-    - "Built Python/MATLAB pipelines for in vivo EEG/LFP/Neuropixels recordings: automated spindle, slow-oscillation (SO), and sharp-wave ripple (SWR) detection, SO&ndash;spindle&ndash;SWR coupling, interictal epileptiform discharge (IED) exclusion, and permutation surrogate testing."
-    - "Quantifying how noradrenergic receptor blockade alters spindle dynamics, infraslow oscillation (ISO) clustering, and cross-regional coupling in neurodegenerative circuits."
+    - "Probing how intrinsic hyperexcitability disrupts sleep-dependent hippocampal&ndash;cortical coordination in an Alzheimer&rsquo;s disease mouse model."
+    - "Built Python/MATLAB pipelines for in vivo EEG/LFP/Neuropixels analysis: automated SO, spindle, and SWR detection, SO&ndash;spindle&ndash;SWR coupling, IED exclusion, and permutation surrogates."
+    - "Quantifying effects of noradrenergic receptor blockade on spindle dynamics, infraslow oscillation (ISO) clustering, and cross-regional coupling."
 
 - role: "Research Intern"
   when: "Feb 2026 &ndash; Present"
-  org: "Neural Data Lab, University of Nottingham, United Kingdom (Remote), PI: Prof. Mark Humphries"
+  org: "Neural Data Lab, University of Nottingham, United Kingdom, PI: Prof. Mark Humphries"
   image: "/assets/img/state-space.svg"
   bullets:
-    - "Engineered a modular Python/MATLAB neural-manifold pipeline (PCA, jPCA, participation ratio, subspace alignment, RQA, LDS modelling) to quantify low-dimensional attractor geometry and stability."
-    - "Tracking attractor deformation and recovery across age- and learning-dependent responses to perturbation and sensitisation to characterise how learning and ageing reshape population scaffolds."
+    - "Developing a modular Python/MATLAB manifold pipeline (PCA, jPCA, participation ratio, subspace alignment, RQA, LDS) to quantify low-dimensional attractor geometry and stability."
+    - "Tracking attractor deformation and recovery under perturbation and sensitisation to map how learning and ageing reshape population dynamics."
 
 - role: "Research Intern"
   when: "Aug &ndash; Dec 2025"
   org: "JNCASR, Bangalore, India, Co-PIs: Prof. K. S. Narayan &amp; Prof. Santosh Ansumali"
   image: "/assets/img/memory-states.svg"
   bullets:
-    - "Formulated dynamical-systems simulations in Python modelling how local periodic neural order propagates into aperiodic domains, demonstrating emergent macroscopic memory-like stability from local interactions."
-    - "Extension of Master&rsquo;s thesis: &ldquo;Propagation of Periodic Neuronal Information into Uniform Substrates as Emergent Macroscopic Memory&rdquo; (manuscript submitted to Neural Networks)."
+    - "Built Python dynamical-systems simulations showing how local periodic neural order propagates into aperiodic domains, generating emergent macroscopic memory-like stability."
+    - "Thesis extension: &ldquo;Propagation of Periodic Neuronal Information into Uniform Substrates as Emergent Macroscopic Memory&rdquo; (submitted to Neural Networks)."
 
 - role: "REYES STEM Research Mentor / Lead"
   when: "Jul &ndash; Aug 2025"
   org: "University of California, Berkeley, Remote"
   image: "/assets/img/silent-recall.svg"
   bullets:
-    - "Led a 4-person team to develop a Python machine-learning pipeline decoding covert memory states from high-frequency micro-saccade and pupil dynamics time-series."
+    - "Led a 4-person team building a Python ML pipeline to decode covert memory states from high-frequency microsaccade and pupillometry time-series."
 
 - role: "Master&rsquo;s Thesis Researcher"
   when: "Aug 2024 &ndash; Jul 2025"
@@ -37,9 +37,9 @@
   doi: "10.1021/acsabm.6c00477"
   bullets:
     - "&ldquo;Electrically Contrasting Periodic Polymer Interfaces Guide Neuronal Growth&rdquo;"
-    - "Built a dual agent-based and stochastic simulation framework in Python identifying geometric regimes optimising neurite alignment vs. branching, validated against experimental morphometrics."
-    - "Fabricated micropatterned PVDF-TrFE/PEDOT:PSS substrates (characterised via AFM, PFM, KPFM, XRD, impedance), cultured primary cortical neurons, and quantified neurite topology with ImageJ/Fiji SNT."
-    - "Built custom electrodes and signal-processing scripts for non-contact 30-min recordings at 1 kHz of functional network activity."
+    - "Built an agent-based/stochastic Python model identifying geometric regimes that optimise neurite alignment vs. branching, validated against experimental morphometrics."
+    - "Fabricated micropatterned PVDF-TrFE/PEDOT:PSS substrates (AFM, PFM, KPFM, XRD, impedance), cultured primary cortical neurons, and quantified neurite topology (Fiji SNT)."
+    - "Engineered custom electrodes and signal-processing scripts for 1 kHz non-contact recordings of functional network activity."
 
 - role: "Summer Research Intern"
   when: "May &ndash; Jun 2024"
@@ -48,5 +48,5 @@
   doi: "10.1016/j.exer.2025.110593"
   repo: "burst-detection"
   bullets:
-    - "Performed ex vivo MEA electrophysiology and calcium imaging of spontaneous retinal waves in embryonic chick acute slices with pharmacological manipulation of GABAergic signalling."
-    - "Built a Python pipeline for automated wave-front detection, cross-correlation velocity mapping, and spatiotemporal quantification."
+    - "Performed ex vivo MEA electrophysiology and calcium imaging of spontaneous retinal waves in embryonic chick slices under GABAergic pharmacological manipulation."
+    - "Built a Python pipeline for automated wavefront detection, cross-correlation velocity mapping, and spatiotemporal analysis."
